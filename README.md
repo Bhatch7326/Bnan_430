@@ -1,52 +1,74 @@
-# Bnan_430
-Portfolio of Projects From my Data Visualization Course This will Include the Completion of Assignments In Excel, Tableau, PowerBi Adobe Express, and Various AI tools
+# BNAN 430: Data Visualization Portfolio
 
-Inittial E-Commerce Profitabilty Analysis, Develop a basic profitiablity set of dashboards and explain your design https://public.tableau.com/app/profile/bryce.hatch/viz/Bnan_430_Assignment3/DesignJustification 
+**Bryce Hatch** · Business Analytics, Eller College of Management, University of Arizona (May 2027)
 
-Part 2 of The E-Commerce Profitabilty Analysis: 
-https://public.tableau.com/app/profile/bryce.hatch/viz/Bryce_Hatch_Bnan_430_Flex4/AccountPortfolioDashboard?publish=yes 
+Coursework from BNAN 430, Data Visualization. Each project starts from a business question, answers it with a dashboard or visual story, and ends with a recommendation for a named decision maker. Tools: Excel, Tableau, Power BI (DAX), Adobe Express and generative AI.
 
+📄 **[Resume (PDF)](Resume/Bryce_Hatch_Resume.pdf)** · 📊 **[Tableau Public profile](https://public.tableau.com/app/profile/bryce.hatch)** · 🏈 **[Sports analytics projects](https://github.com/brycemhatch-eng)**
 
-### Data Visualization in Power BI — DataCamp
-**Completed:** October 12, 2026
-**Certificate:** https://github.com/Bhatch7326/Bnan_430/blob/main/Certificates/Power%20BI%20Data%20VIz.pdf 
-**Tableau Story:** https://public.tableau.com/app/profile/bryce.hatch/viz/BNAN430Portfolio/IntrotoPowerBI?publish=yes
-My case rests on work I’ve done, not on tools I’ve opened. In Flex 4 I built the Account Portfolio Dashboard in Tableau. Its Top 10 Accounts view is a plain ranked table, so Anita and Marcus have to read every Net Contributions figure to spot an account that is slipping. If I rebuilt it in Power BI with conditional formatting, a red-to-green scale on Net Contributions would flag those accounts before anyone reads a number. In Flex 6, DataCamp’s Introduction to DAX in Power BI, I wrote measures with CALCULATE to change filter context. Applied here, a single Net Contributions measure could answer by tier, by account, or against last year.
-At Southwest I would keep Excel for one-off reconciliations, quick ad hoc questions, and anything finance will audit cell by cell. Tableau fits exploratory analysis and presentation stories, where freedom of layout matters more than governance. Power BI fits reports that need a shared data model, scheduled refresh, and a home inside Microsoft 365. My honest gap is that all of my Power BI work has been DataCamp exercises on prepared data, and I have never pointed Power BI Desktop at real company data. I would close it by connecting Power BI Desktop to Southwest’s live account data and rebuilding the Account Portfolio Dashboard as a shared model. Before Anita and Marcus rely on it, I would check every total against the Excel figures finance already trusts.
+## Projects
 
-##BNAN 430
-**Completed:** October 19, 2026 
-Advancing in Excel and Tableau Pt. 3  Which non-contactless cards should Bear Down Bank replace early this quarter to maximize customer benefit while avoiding unnecessary replacement costs? https://public.tableau.com/app/profile/bryce.hatch/viz/BearDownBankCardPortfolioReview/PortfolioOverview?publish=yes If I were to do this again, I would focus more on each sheet individually, and then worry about the dashboard.
+| Date | Project | Tool | Link |
+|---|---|---|---|
+| Fall 2026 | E-Commerce Profitability, Part 1: profitability dashboards and design justification | Tableau | [Dashboard](https://public.tableau.com/app/profile/bryce.hatch/viz/Bnan_430_Assignment3/DesignJustification) |
+| Fall 2026 | E-Commerce Profitability, Part 2: Account Portfolio Dashboard | Tableau | [Dashboard](https://public.tableau.com/app/profile/bryce.hatch/viz/Bryce_Hatch_Bnan_430_Flex4/AccountPortfolioDashboard) |
+| Fall 2026 | Power BI path: when to use Excel, Tableau or Power BI | Tableau story | [Story](https://public.tableau.com/app/profile/bryce.hatch/viz/BNAN430Portfolio/PowerBIPath-nSouthwestOfficeSolutions) |
+| Fall 2026 | DAX measures vs calculated columns | Tableau story | [Story](https://public.tableau.com/app/profile/bryce.hatch/viz/BNAN430Portfolio/PowerBIDaxCertification) |
+| Oct 12, 2026 | Data Visualization in Power BI | Tableau story | [Story](https://public.tableau.com/app/profile/bryce.hatch/viz/BNAN430Portfolio/IntrotoPowerBI) |
+| Oct 19, 2026 | Bear Down Bank card replacement | Excel + Tableau | [Dashboard](https://public.tableau.com/app/profile/bryce.hatch/viz/BearDownBankCardPortfolioReview/PortfolioOverview) |
+| Oct 26, 2026 | Wildcat Rewards Card pilot targeting | Excel + Tableau | [Dashboard](https://public.tableau.com/app/profile/bryce.hatch/viz/Bnan430Flex9/ExploratoryDashboard) |
+| Nov 2, 2026 | PIN-reset campaign data story | Adobe Express | [PDF](adobe/hatch-data-storytelling.pdf) · [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:169fa485-a0fb-5187-b7e4-5ad5a5ce381d) |
+| Nov 17, 2026 | PIN-reset product pitch with generative AI | Adobe Express | [PDF](adobe/hatch-product-pitch-draft.pdf) · [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:85c6bc86-6354-5200-80e8-763c3cbbcb4d) |
+| Nov 23, 2026 | Brand standards applied to an IMDb movie dashboard | Tableau | [Workbook](https://public.tableau.com/app/profile/bryce.hatch/viz/Hatch_Flex12/IMDbMovieExplorer) |
 
-##BNAN 430
-**Completed:** October 26, 2026 
-- **Advancing in Excel & Tableau – Pt. 4 (Wildcat Rewards Card):** Which group of Bear Down Bank customers should receive the Wildcat Rewards Card pilot mailing, and how many qualify under Credit Risk's guardrails at a 670 FICO cutoff? https://public.tableau.com/app/profile/bryce.hatch/viz/Bnan430Flex9/ExploratoryDashboard#1 If I did it again, I would test more pilot groups, such as generation within region, before choosing the five-state group.
+## Project notes
 
+### E-Commerce Profitability (Parts 1 and 2)
+Built a set of profitability dashboards, explained each design choice, then extended the work into an Account Portfolio Dashboard. Net Contribution for each account is Sum of Profit minus Cost to Serve, rolled up by tier: Managed $24,150, Self-Serve $15,397, Inside Sales -$16,822.
 
+### Power BI and DAX
+Using the Account Portfolio Dashboard as the example, I showed how Power BI would improve it. Conditional formatting on Net Contributions would flag slipping accounts before anyone reads a number. The tier total belongs in a DAX **measure**, not a calculated column, because it has to recalculate whenever a reader changes the Segment or Tier filter; written once with `CALCULATE`, the same measure can feed the scatterplot, the Top 10 chart and the account list.
 
-**Nov 2, 2026 · Data Storytelling with Adobe Express**
+When I'd use each tool: Excel for one-off reconciliations and anything finance audits cell by cell; Tableau for exploratory analysis and presentation stories; Power BI for shared data models, scheduled refresh and Microsoft 365 reporting. My honest gap: my Power BI work so far has used prepared course data. I'd close it by connecting Power BI Desktop to live company data and checking every total against the Excel figures finance already trusts.
 
-Work sample for Mei Tanaka, Director of Fraud Prevention at Bear Down Bank: run the PIN-reset campaign, starting with the 150 customers whose PINs are 20+ years old.
+### Bear Down Bank card replacement
+**Question:** which non-contactless cards should the bank replace early this quarter to maximize customer benefit while avoiding unnecessary replacement costs?
+**Lesson:** next time I would perfect each sheet before building the dashboard.
 
-[Work sample (PDF)](https://github.com/Bhatch7326/Bnan_430/blob/main/adobe/hatch-data-storytelling.pdf) · [Adobe Express] https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:169fa485-a0fb-5187-b7e4-5ad5a5ce381d?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other 
+### Wildcat Rewards Card pilot
+**Question:** which customers should receive the pilot mailing, and how many qualify under Credit Risk's guardrails at a 670 FICO cutoff?
+**Lesson:** I would test more pilot groups, such as generation within region, before choosing the five-state group.
 
-Design choice: I used three ranked bars labeled by contact order instead of a histogram of PIN age across all 5,802 cards, because Mei's decision is who to contact first, and the bars turn the 594 long-unchanged customers into a clear sequence of 150, 187, and 257. I removed the debit and credit split of the affected cards; Mei's team contacts customers, not card types, so removing it kept the page focused on who to contact first.
+### PIN-reset data story (Adobe Express)
+Work sample for Bear Down Bank's Director of Fraud Prevention: run the PIN-reset campaign, starting with the 150 customers whose PINs are 20+ years old.
+**Design choice:** three ranked bars labeled by contact order instead of a histogram of PIN age across all 5,802 cards, because the decision is who to contact first. The bars turn the 594 long-unchanged customers into a clear sequence of 150, 187 and 257. I dropped the debit/credit split because the team contacts customers, not card types.
 
-Training completed: Nov 2, 2026
+### PIN-reset product pitch (Adobe Express + generative AI)
+Pitch to approve a six-week first phase contacting those 150 customers.
+**Toughest objection:** "Your data has no fraud losses in it, so how do I know old PINs are worth the effort?" Slide 6 answers it: the deck makes no savings claim, and phase 1 ends with a before-and-after exposure count, so the decision on the other 444 customers rests on measured results.
 
-**Nov 17, 2026 · Product Pitch with Generative AI in Adobe Express**
+### Brand standards in Tableau
+Rebranded a public IMDb movie dashboard and built a brief for an advertiser-partnerships manager: do family-friendly (G, PG, PG-13) movies draw enough audience engagement to support their own ad package?
+**Lesson:** pick the theme and build the brand palette before touching any chart; switching themes mid-build means redoing every text and mark color.
 
-Pitch to Mei Tanaka, Director of Fraud Prevention at Bear Down Bank: approve a six-week first phase to contact the 150 customers whose PINs are 20 or more years old.
+## Certificates
 
-(https://github.com/Bhatch7326/Bnan_430/blob/main/adobe/hatch-product-pitch-draft.pdf)  · (https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:85c6bc86-6354-5200-80e8-763c3cbbcb4d?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+| Certificate | Provider | Completed |
+|---|---|---|
+| [Introduction to Power BI](Certificates/DataCamp%20-%20Introduction%20to%20Power%20BI.pdf) | DataCamp | Sep 29, 2026 |
+| [Introduction to DAX in Power BI](Certificates/DAX%20certificate.pdf) | DataCamp | Oct 6, 2026 |
+| [Data Visualization in Power BI](Certificates/Power%20BI%20Data%20VIz.pdf) | DataCamp | Oct 12, 2026 |
+| [AI Fluency: Framework & Foundations](Certificates/Claude%20Academy%20-%20AI%20Fluency.pdf) | Anthropic Claude Academy | Sep 8, 2026 |
 
-Toughest objection: "Your data has no fraud losses in it, so how do I know old PINs are worth the effort?" Slide 6 answers it: the deck makes no savings claim, and phase 1 is limited to 150 customers and ends with a before-and-after exposure count, so the decision on the other 444 rests on measured results.
+## Repository layout
 
+```
+Resume/          current resume (PDF)
+Certificates/    DataCamp and Claude Academy certificates
+adobe/           Adobe Express work samples (PDF)
+```
 
-**November 23, 2026 · Brand Standard Application in Tableau**
+## More of my work
 
-Rebranded a public IMDb movie dashboard, then built a brief for Alicia Grant, Manager of Advertiser Partnerships: do family-friendly (G, PG, PG-13) movies draw enough audience engagement to support their own ad package?
-
-[Tableau workbook](https://public.tableau.com/app/profile/bryce.hatch/viz/Hatch_Flex12/IMDbMovieExplorer)
-
-One thing I'd change: I would pick the dark theme and build the brand palette before touching any chart. Switching themes mid-build means redoing every text and mark color.
+- **[Hatch's Picks](https://github.com/brycemhatch-eng/Hatch-s-Picks)**: machine-learning NFL model with a live, auto-updating picks site
+- **[Hatch's Hoops](https://github.com/brycemhatch-eng/Hoops)**: machine-learning men's college basketball model and ratings site
